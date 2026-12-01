@@ -1,5 +1,8 @@
 # Tillväxtkalkylatorn
 
+**[Prova direkt i webbläsaren →](https://jenny-creates.github.io/tillvaxtkalkylator/)** · Gratis, inget att installera
+
+
 Tre enkla kalkylatorer för dig som driver ett litet företag och vill veta om din marknadsföring lönar sig.
 
 | Kalkylator | Frågan den svarar på |
@@ -10,7 +13,7 @@ Tre enkla kalkylatorer för dig som driver ett litet företag och vill veta om d
 
 ## Så använder du den
 
-Öppna `index.html` i en webbläsare och fyll i dina egna siffror. Resultatet uppdateras direkt.
+**[Prova kalkylatorn direkt i webbläsaren →](https://jenny-creates.github.io/tillvaxtkalkylator/)** och fyll i dina egna siffror. Resultatet uppdateras direkt. Du kan också ladda ner `index.html` och öppna den lokalt.
 
 Inget installeras, inget sparas och inget skickas någonstans. Allt räknas i din webbläsare.
 
@@ -50,3 +53,8 @@ A small, dependency-free web app in Swedish with three marketing calculators for
 ## Licens
 
 MIT, se [LICENSE](LICENSE).
+
+
+## Gillar du det här?
+
+Ge repot en ⭐ så hittar fler det, och följ mig här på GitHub för fler verktyg och AI-skills för marknadsteam.
