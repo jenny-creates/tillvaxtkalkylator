@@ -2,6 +2,7 @@
 
 **[Prova direkt i webbläsaren →](https://jenny-creates.github.io/tillvaxtkalkylator/)** · Gratis, inget att installera
 
+> 🇬🇧 **In English:** Three free marketing calculators for small business owners (in Swedish): customer acquisition cost, campaign break-even and how many leads you need. [Try it in your browser](https://jenny-creates.github.io/tillvaxtkalkylator/) · [English summary below](#in-english).
 
 Tre enkla kalkylatorer för dig som driver ett litet företag och vill veta om din marknadsföring lönar sig.
 
